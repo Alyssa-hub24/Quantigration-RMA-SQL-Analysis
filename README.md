@@ -27,6 +27,7 @@ JOIN Orders ON Customers.CustomerID = Orders.CustomerID
 JOIN RMA ON Orders.OrderID = RMA.OrderID
 GROUP BY Customers.State
 ORDER BY total_returns DESC;
+```
 
 - Calculates total return volume and percentage of each share of the total company returns by SKU:
 
@@ -39,3 +40,4 @@ FROM Orders
 JOIN RMA ON Orders.OrderID = RMA.OrderID
 GROUP BY Orders.SKU, Orders.Description
 ORDER BY ProductPercentage DESC;
+```
