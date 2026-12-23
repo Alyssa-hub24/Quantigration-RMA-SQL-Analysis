@@ -1,6 +1,8 @@
 # Quantigration-RMA-SQL-Analysis
 A SQL database analysis project evaluating customer orders, product returns (RMAs), and regional sales trends.
 
+- **[View Full Stakeholder Report & Query Output (PDF)](./Quantigration%20RMA%20SQL%20Analysis.pdf)**
+
 **Project Summary**
 
 This project analyzes customer order and Return Merchandise Authorization (RMA) data for Quantigration to help product leadership identify high-return items, regional trends, and potential data gaps. Using SQL queries across relational tables (Orders, Customers, and RMA), I compiled key metrics and analyzed their impact on future transactions. I translated the technical findings into an executive stakeholder report to support inventory optimization and product redesign decisions.
