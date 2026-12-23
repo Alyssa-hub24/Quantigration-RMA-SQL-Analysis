@@ -20,6 +20,7 @@ Conducting this analysis strengthened my ability to query relational databases, 
 
 - Joins Customers, Orders, and RMA tables together to return the count of U.S. states in descending order:
 
+```sql
 SELECT Customers.State, COUNT(*) AS total_returns
 FROM Customers
 JOIN Orders ON Customers.CustomerID = Orders.CustomerID
@@ -29,6 +30,7 @@ ORDER BY total_returns DESC;
 
 - Calculates total return volume and percentage of each share of the total company returns by SKU:
 
+```sql
 SELECT Orders.SKU,
        Orders.Description,
        COUNT(RMA.RMAID) AS total_returned,
